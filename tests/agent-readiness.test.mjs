@@ -56,7 +56,7 @@ void test('homepage negotiates real Markdown and exposes the same content at /in
   variesOnAccept(response)
   const body = await response.text()
   assert.match(body, /^# Samuel Lefèvre/)
-  for (const topic of ['Architecture web & SaaS', 'Backend & data', 'Cloud & delivery', 'Flutter', 'mailto:samuel.lefevr@gmail.com']) {
+  for (const topic of ['Architecture web & SaaS', 'Backend & data', 'Cloud & delivery', 'Flutter', 'mailto:contact@samuel-lefevre.com']) {
     assert.ok(body.includes(topic), topic)
   }
   assert.doesNotMatch(body, /<!doctype|<html/i)
@@ -135,7 +135,7 @@ void test('homepage HTML contains parseable Person JSON-LD and discovery links',
   assert.equal(person.url, 'https://samuel-lefevre.com/')
   assert.ok(person.description.length > 20)
   assert.match(person.jobTitle, /TypeScript/)
-  assert.equal(person.email, 'mailto:samuel.lefevr@gmail.com')
+  assert.equal(person.email, 'mailto:contact@samuel-lefevre.com')
   assert.deepEqual(person.sameAs, [
     'https://www.malt.fr/profile/samuel-lefevre',
     'https://github.com/samulefevre',
@@ -170,7 +170,7 @@ void test('business information pages have substantive, distinct, indexable cont
   const homepage = await (await request('/', 'text/html')).text()
   for (const [path, title, topic] of [
     ['/about', 'À propos', '853 383 883'],
-    ['/contact', 'Contact', 'mailto:samuel.lefevr@gmail.com'],
+    ['/contact', 'Contact', 'mailto:contact@samuel-lefevre.com'],
     ['/privacy', 'Confidentialité', 'stockage local'],
   ]) {
     const response = await request(path, 'text/html')
@@ -197,7 +197,7 @@ void test('llms.txt follows the heading, summary, guidance and linked file-list 
   const body = await response.text()
   assert.match(body, /^# Samuel Lefèvre\n\n> .+/)
   assert.match(body, /When to use this:.*Nuxt\/TypeScript SaaS/)
-  assert.match(body, /How to contact:.*samuel\.lefevr@gmail\.com/)
+  assert.match(body, /How to contact:.*contact@samuel-lefevre\.com/)
   assert.match(body, /Availability, pricing, delivery dates.*confirmed directly/)
   for (const section of body.split(/^## .+$/m).slice(1)) {
     for (const line of section.trim().split('\n').filter(Boolean)) {

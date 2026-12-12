@@ -19,11 +19,11 @@ useHead({ link: [{ rel: 'canonical', href: 'https://samuel-lefevre.com/privacy' 
     <section>
       <h2>Messages et demandes professionnelles</h2>
       <p>Si vous me contactez par courriel, les informations que vous choisissez de communiquer, comme votre nom, votre adresse de réponse et la description de votre projet, servent à répondre à votre demande et à suivre nos échanges. Selon leur objet, ces échanges relèvent de démarches précontractuelles demandées par vous ou de l’intérêt légitime à répondre à une sollicitation professionnelle. Évitez d’envoyer des secrets techniques ou des données sensibles non nécessaires à votre demande.</p>
-      <p>La conservation des échanges dépend de leur objet, du suivi de la relation et des obligations légales applicables. Vous pouvez demander des précisions sur les informations conservées et leur durée en écrivant à <ULink to="mailto:samuel.lefevr@gmail.com">samuel.lefevr@gmail.com</ULink>. Les messages sont transmis par les services de messagerie utilisés par les correspondants ; ils ne sont pas collectés par un formulaire sur ce site.</p>
+      <p>La conservation des échanges dépend de leur objet, du suivi de la relation et des obligations légales applicables. Vous pouvez demander des précisions sur les informations conservées et leur durée en écrivant à <ULink to="mailto:contact@samuel-lefevre.com">contact@samuel-lefevre.com</ULink>. Les messages sont transmis par les services de messagerie utilisés par les correspondants ; ils ne sont pas collectés par un formulaire sur ce site.</p>
     </section>
     <section>
       <h2>Vos droits et les liens externes</h2>
-      <p>Pour demander l’accès, la rectification ou l’effacement de données vous concernant, ou exercer les autres droits applicables à votre situation, contactez Samuel Lefèvre à <ULink to="mailto:samuel.lefevr@gmail.com">samuel.lefevr@gmail.com</ULink>. Vous pouvez également adresser une réclamation à la CNIL. Les profils Malt, GitHub et LinkedIn sont des sites externes : lorsque vous suivez leurs liens, leurs propres conditions et politiques de confidentialité s’appliquent.</p>
+      <p>Pour demander l’accès, la rectification ou l’effacement de données vous concernant, ou exercer les autres droits applicables à votre situation, contactez Samuel Lefèvre à <ULink to="mailto:contact@samuel-lefevre.com">contact@samuel-lefevre.com</ULink>. Vous pouvez également adresser une réclamation à la CNIL. Les profils Malt, GitHub et LinkedIn sont des sites externes : lorsque vous suivez leurs liens, leurs propres conditions et politiques de confidentialité s’appliquent.</p>
     </section>
   </InformationPage>
 </template>

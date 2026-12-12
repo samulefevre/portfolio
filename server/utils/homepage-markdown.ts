@@ -39,7 +39,7 @@ L’architecture sépare quatre couches : interface (Nuxt, Flutter), application
 
 Échangeons sur vos besoins, vos contraintes et la meilleure façon d’avancer.
 
-- [Courriel : samuel.lefevr@gmail.com](mailto:samuel.lefevr@gmail.com)
+- [Courriel : contact@samuel-lefevre.com](mailto:contact@samuel-lefevre.com)
 - [Malt](https://www.malt.fr/profile/samuel-lefevre)
 - [GitHub](https://github.com/samulefevre)
 - [LinkedIn](https://www.linkedin.com/in/samuel-lefevre)
