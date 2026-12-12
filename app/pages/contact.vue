@@ -13,7 +13,7 @@ useHead({ link: [{ rel: 'canonical', href: 'https://samuel-lefevre.com/contact' 
   >
     <section>
       <h2>Échanger directement</h2>
-      <p>Vous pouvez m’écrire à <ULink to="mailto:samuel.lefevr@gmail.com">samuel.lefevr@gmail.com</ULink> ou me joindre au <ULink to="tel:+33622925141">06 22 92 51 41</ULink>. Mon profil <ULink to="https://www.malt.fr/profile/samuel-lefevre">Malt</ULink> constitue un autre canal pour présenter votre besoin professionnel. Basé en France, je travaille à distance sur des applications web et mobiles. Le site ne propose ni formulaire de collecte, ni réservation automatique : la prise de contact se fait directement par ces canaux.</p>
+      <p>Vous pouvez m’écrire à <ULink to="mailto:contact@samuel-lefevre.com">contact@samuel-lefevre.com</ULink> ou me joindre au <ULink to="tel:+33622925141">06 22 92 51 41</ULink>. Mon profil <ULink to="https://www.malt.fr/profile/samuel-lefevre">Malt</ULink> constitue un autre canal pour présenter votre besoin professionnel. Basé en France, je travaille à distance sur des applications web et mobiles. Le site ne propose ni formulaire de collecte, ni réservation automatique : la prise de contact se fait directement par ces canaux.</p>
     </section>
     <section>
       <h2>Préparer un premier échange</h2>

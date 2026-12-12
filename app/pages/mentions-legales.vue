@@ -85,8 +85,8 @@ const cardUi = {
           </dt>
           <dd>
             <ULink
-              to="mailto:samuel.lefevr@gmail.com"
-            >samuel.lefevr@gmail.com</ULink>
+              to="mailto:contact@samuel-lefevre.com"
+            >contact@samuel-lefevre.com</ULink>
           </dd>
         </dl>
       </UPageCard>
@@ -163,8 +163,8 @@ const cardUi = {
         </p>
         <p>
           Si vous prenez contact par courriel, les informations que vous communiquez sont utilisées pour répondre à votre demande et suivre nos échanges. Vous pouvez demander l’accès, la rectification ou l’effacement des données vous concernant en écrivant à <ULink
-            to="mailto:samuel.lefevr@gmail.com"
-          >samuel.lefevr@gmail.com</ULink>.
+            to="mailto:contact@samuel-lefevre.com"
+          >contact@samuel-lefevre.com</ULink>.
         </p>
       </UPageCard>
     </UPageSection>
