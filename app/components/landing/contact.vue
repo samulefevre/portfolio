@@ -24,7 +24,7 @@ const ctaUi = {
     </template>
     <div class="portfolio-contact-actions">
       <UButton
-        to="mailto:samuel.lefevr@gmail.com"
+        to="mailto:contact@samuel-lefevre.com"
         label="Discuter de votre projet"
         trailing-icon="i-lucide-arrow-up-right"
         color="neutral"
