@@ -197,7 +197,7 @@ void test('llms.txt follows the heading, summary, guidance and linked file-list 
   const body = await response.text()
   assert.match(body, /^# Samuel Lefèvre\n\n> .+/)
   assert.match(body, /When to use this:.*Nuxt\/TypeScript SaaS/)
-  assert.match(body, /How to contact:.*samuel\.lefevr@gmail\.com/)
+  assert.match(body, /How to contact:.*contact@samuel-lefevre\.com/)
   assert.match(body, /Availability, pricing, delivery dates.*confirmed directly/)
   for (const section of body.split(/^## .+$/m).slice(1)) {
     for (const line of section.trim().split('\n').filter(Boolean)) {
